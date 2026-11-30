@@ -1,7 +1,8 @@
 # MP-1
 
 # INPUT:
-<img width="875" height="892" alt="Screenshot 2026-11-30 221339" src="https://github.com/user-attachments/assets/4de0d6ba-c442-44f7-839f-934d9db6477b" />
+<img width="732" height="460" alt="Screenshot 2026-11-30 221142" src="https://github.com/user-attachments/assets/7ea3da83-8099-48a6-9152-9fd794ac1447" />
+
 
 
 # OUTPUT:
